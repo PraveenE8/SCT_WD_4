@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Navigation Menu</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f4f8;
+            color: #1a202c;
+            line-height: 1.6;
+        }
+        .header-bg {
+            background-color: transparent;
+            backdrop-filter: blur(8px);
+            transition: background-color 0.3s ease-in-out;
+        }
+        .header-scrolled {
+            background-color: rgba(255, 255, 255, 0.9);
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        }
+        .header-scrolled .nav-link {
+            color: #4a5568;
+        }
+    </style>
+</head>
+<body class="bg-gray-100">
+
+    <!-- Fixed Header Navigation -->
+    <header id="main-header" class="fixed w-full z-50 top-0 left-0 transition-all duration-300 ease-in-out header-bg">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center rounded-b-lg">
+            <div class="text-xl font-bold text-gray-800 transition-colors duration-300" id="logo-text">
+                Company<span class="text-blue-500">Logo</span>
+            </div>
+            <nav>
+                <ul class="flex space-x-2 md:space-x-4">
+                    <li><a href="#home" class="text-lg font-semibold nav-link text-gray-800 p-2 rounded-md transition-all duration-300 hover:bg-gray-200 hover:text-blue-500 hover:scale-105">Home</a></li>
+                    <li><a href="#about" class="text-lg font-semibold nav-link text-gray-800 p-2 rounded-md transition-all duration-300 hover:bg-gray-200 hover:text-blue-500 hover:scale-105">About</a></li>
+                    <li><a href="#services" class="text-lg font-semibold nav-link text-gray-800 p-2 rounded-md transition-all duration-300 hover:bg-gray-200 hover:text-blue-500 hover:scale-105">Services</a></li>
+                    <li><a href="#contact" class="text-lg font-semibold nav-link text-gray-800 p-2 rounded-md transition-all duration-300 hover:bg-gray-200 hover:text-blue-500 hover:scale-105">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Content Sections -->
+    <main class="pt-24">
+        <!-- Home Section -->
+        <section id="home" class="min-h-screen bg-white flex items-center justify-center p-8 md:p-16">
+            <div class="text-center">
+                <h1 class="text-5xl md:text-7xl font-bold text-gray-800 mb-4 rounded-lg">Welcome to Our Page</h1>
+                <p class="text-lg md:text-xl text-gray-600 mb-8 max-w-2xl mx-auto rounded-lg">
+                    Discover our innovative solutions and services designed to help you succeed.
+                </p>
+                <a href="#about" class="bg-blue-500 text-white font-bold py-3 px-8 rounded-full shadow-lg hover:bg-blue-600 transition-all duration-300 transform hover:scale-105">
+                    Learn More
+                </a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="min-h-screen bg-gray-50 flex items-center justify-center p-8 md:p-16">
+            <div class="container mx-auto max-w-4xl text-center">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-800 mb-6 rounded-lg">About Us</h2>
+                <p class="text-gray-700 text-lg md:text-xl mb-6 rounded-lg">
+                    We are a passionate team dedicated to creating high-quality, user-centric products. Our mission is to simplify complex challenges and provide exceptional value to our clients.
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12">
+                    <div class="bg-white p-6 rounded-xl shadow-lg transform hover:scale-105 transition-transform duration-300 group hover:bg-gray-200">
+                        <h3 class="text-2xl font-semibold text-gray-800 mb-2 group-hover:text-blue-600">Our Vision</h3>
+                        <p class="text-gray-600 group-hover:text-blue-600">To be a leader in innovation, providing solutions that empower businesses and individuals alike.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl shadow-lg transform hover:scale-105 transition-transform duration-300 group hover:bg-gray-200">
+                        <h3 class="text-2xl font-semibold text-gray-800 mb-2 group-hover:text-blue-600">Our Mission</h3>
+                        <p class="text-gray-600 group-hover:text-blue-600">To deliver outstanding quality and service, always prioritizing the needs and goals of our clients.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl shadow-lg transform hover:scale-105 transition-transform duration-300 group hover:bg-gray-200">
+                        <h3 class="text-2xl font-semibold text-gray-800 mb-2 group-hover:text-blue-600">Our Values</h3>
+                        <p class="text-gray-600 group-hover:text-blue-600">Integrity, collaboration, and continuous improvement are at the core of everything we do.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="min-h-screen bg-white flex items-center justify-center p-8 md:p-16">
+            <div class="container mx-auto max-w-4xl text-center">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-800 mb-6 rounded-lg">Our Services</h2>
+                <p class="text-gray-700 text-lg md:text-xl mb-6 rounded-lg">
+                    We offer a wide range of services tailored to meet your unique needs. Our team is ready to help you achieve your goals.
+                </p>
+                <ul class="grid grid-cols-1 md:grid-cols-2 gap-8 text-left mt-12">
+                    <li class="bg-gray-50 p-6 rounded-xl shadow-md transition-all duration-300 transform hover:scale-105 group hover:bg-blue-100 hover:text-blue-600">
+                        <h3 class="text-2xl font-semibold mb-2 group-hover:text-blue-600">Web Development</h3>
+                        <p class="group-hover:text-blue-600">Crafting stunning and responsive websites for a seamless user experience.</p>
+                    </li>
+                    <li class="bg-gray-50 p-6 rounded-xl shadow-md transition-all duration-300 transform hover:scale-105 group hover:bg-green-100 hover:text-green-600">
+                        <h3 class="text-2xl font-semibold mb-2 group-hover:text-green-600">Mobile App Design</h3>
+                        <p class="group-hover:text-green-600">Designing intuitive and beautiful mobile applications for iOS and Android.</p>
+                    </li>
+                    <li class="bg-gray-50 p-6 rounded-xl shadow-md transition-all duration-300 transform hover:scale-105 group hover:bg-purple-100 hover:text-purple-600">
+                        <h3 class="text-2xl font-semibold mb-2 group-hover:text-purple-600">UI/UX Consulting</h3>
+                        <p class="group-hover:text-purple-600">Providing expert guidance to enhance your product's usability and user satisfaction.</p>
+                    </li>
+                    <li class="bg-gray-50 p-6 rounded-xl shadow-md transition-all duration-300 transform hover:scale-105 group hover:bg-yellow-100 hover:text-yellow-600">
+                        <h3 class="text-2xl font-semibold mb-2 group-hover:text-yellow-600">Brand Strategy</h3>
+                        <p class="group-hover:text-yellow-600">Building a strong and memorable brand identity that resonates with your audience.</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="min-h-screen bg-gray-50 flex items-center justify-center p-8 md:p-16">
+            <div class="container mx-auto max-w-2xl text-center">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-800 mb-6 rounded-lg">Contact Us</h2>
+                <p class="text-gray-700 text-lg md:text-xl mb-8 rounded-lg">
+                    We would love to hear from you. Please reach out with any questions or inquiries.
+                </p>
+                <form class="bg-white p-8 rounded-xl shadow-lg">
+                    <div class="mb-6 text-left">
+                        <label for="name" class="block text-gray-700 text-sm font-bold mb-2">Name</label>
+                        <input type="text" id="name" name="name" class="shadow appearance-none border rounded-lg w-full py-3 px-4 text-gray-700 leading-tight focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all duration-300">
+                    </div>
+                    <div class="mb-6 text-left">
+                        <label for="email" class="block text-gray-700 text-sm font-bold mb-2">Email</label>
+                        <input type="email" id="email" name="email" class="shadow appearance-none border rounded-lg w-full py-3 px-4 text-gray-700 leading-tight focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all duration-300">
+                    </div>
+                    <div class="mb-6 text-left">
+                        <label for="message" class="block text-gray-700 text-sm font-bold mb-2">Message</label>
+                        <textarea id="message" name="message" rows="5" class="shadow appearance-none border rounded-lg w-full py-3 px-4 text-gray-700 leading-tight focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all duration-300"></textarea>
+                    </div>
+                    <button type="submit" class="bg-blue-500 text-white font-bold py-3 px-8 rounded-full shadow-lg hover:bg-blue-600 transition-all duration-300 transform hover:scale-105 w-full">
+                        Send Message
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const header = document.getElementById('main-header');
+            const navLinks = document.querySelectorAll('.nav-link');
+            const logoText = document.getElementById('logo-text');
+            const sections = document.querySelectorAll('section[id]');
+
+            // Function to handle scroll and update header style
+            function handleScroll() {
+                if (window.scrollY > 50) {
+                    header.classList.add('header-scrolled');
+                    logoText.classList.add('text-gray-600');
+                    logoText.classList.remove('text-gray-800');
+                    navLinks.forEach(link => {
+                        link.classList.remove('text-gray-800');
+                        link.classList.add('text-gray-600');
+                    });
+                } else {
+                    header.classList.remove('header-scrolled');
+                    logoText.classList.remove('text-gray-600');
+                    logoText.classList.add('text-gray-800');
+                    navLinks.forEach(link => {
+                        link.classList.remove('text-gray-600');
+                        link.classList.add('text-gray-800');
+                    });
+                }
+            }
+
+            // Function to handle active navigation link on scroll
+            function updateActiveLink() {
+                const scrollPosition = window.scrollY + 200; // Add an offset
+
+                sections.forEach(section => {
+                    const sectionTop = section.offsetTop;
+                    const sectionHeight = section.offsetHeight;
+                    const sectionId = section.getAttribute('id');
+
+                    if (scrollPosition >= sectionTop && scrollPosition < sectionTop + sectionHeight) {
+                        navLinks.forEach(link => {
+                            link.classList.remove('font-bold', 'text-blue-500');
+                            if (link.getAttribute('href') === `#${sectionId}`) {
+                                link.classList.add('font-bold', 'text-blue-500');
+                            }
+                        });
+                    }
+                });
+            }
+
+            // Add event listeners
+            window.addEventListener('scroll', () => {
+                handleScroll();
+                updateActiveLink();
+            });
+
+            // Initial call to set state on page load
+            handleScroll();
+            updateActiveLink();
+        });
+    </script>
+</body>
+</html>
